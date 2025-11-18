@@ -1,0 +1,131 @@
+/* Global Styles */
+body {
+  background: linear-gradient(to right, #f0f4f8, #d9e2ec);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+/* Navbar */
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.navbar-nav .nav-link {
+  color: #fff;
+  margin-left: 1rem;
+}
+
+.navbar-nav .nav-link:hover {
+  text-decoration: underline;
+}
+
+/* Card Styling */
+.card {
+  border-radius: 12px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Input Fields */
+.custom-input {
+  border: 2px solid #ced4da;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 1rem;
+  background-color: #fff;
+  transition: border-color 0.3s ease;
+}
+
+.custom-input:focus {
+  border-color: #2b5876;
+  box-shadow: 0 0 5px rgba(43, 88, 118, 0.5);
+}
+
+/* Buttons */
+.custom-btn {
+  border-radius: 8px;
+  font-weight: 500;
+  padding: 10px 20px;
+  transition: transform 0.2s ease;
+}
+
+.custom-btn:hover {
+  transform: scale(1.05);
+}
+
+.btn-outline-primary,
+.btn-outline-warning,
+.btn-outline-danger,
+.btn-outline-info {
+  border-radius: 8px;
+}
+
+/* Table Styling */
+.custom-table {
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.custom-table th {
+  font-weight: 600;
+  background-color: #2b5876;
+  color: #fff;
+  text-align: center;
+}
+
+.custom-table td {
+  text-align: center;
+  vertical-align: middle;
+}
+
+/* Responsive Image Styling */
+img.shadow {
+  transition: transform 0.3s ease;
+}
+
+img.shadow:hover {
+  transform: scale(1.03);
+}
+
+/* Section Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+h2, h3, h4 {
+  animation: fadeInUp 0.6s ease;
+}
+
+.contact-section {
+  background-image: url("https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1600&q=80");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #fff;
+}
+
+.contact-section .card {
+  background-color: rgba(255, 255, 255, 0.95);
+  border-radius: 12px;
+}
+
+.contact-section h2 {
+  font-weight: bold;
+  animation: fadeInUp 0.6s ease;
+}
+
+.contact-section i {
+  font-size: 1.2rem;
+}
